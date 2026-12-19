@@ -9,5 +9,5 @@ I’m a systems and full-stack developer based in Jaipur. I’m building [NexusO
 ### More of my work
 
 - **[Pulse](https://github.com/rajvveer/Pulse_backend_c-)** · I ported a neighborhood social network’s backend from Node.js to C++ and built a [Next.js moderation dashboard](https://github.com/rajvveer/Pulse_admin).
-- **[GoalSpring](https://github.com/rajvveer/tara)** · A Flutter app that turns a spoken goal into daily actions. [Try the sample space locally](https://github.com/rajvveer/tara#demo-choices).
+- **[ASHVECTOR](https://github.com/rajvveer/Call_oF_Duty)** · A 6v6 browser shooter built with TypeScript and Three.js. The [networking guide](https://github.com/rajvveer/Call_oF_Duty/blob/main/docs/NETWORKING.md) explains how clients predict movement between server updates.
 - **[Samurai](https://github.com/rajvveer/Samurai)** · I tested how an activity feed handles up to 900,000 events. The [load test report](https://github.com/rajvveer/Samurai/blob/main/docs/LOAD_TEST_REPORT.md) shows where latency spikes as more clients connect.
