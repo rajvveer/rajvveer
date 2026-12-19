@@ -22,6 +22,15 @@ I switched disk reads to DMA, bounded the filesystem cache and limited redraws t
 
 </details>
 
+## [Axiom-1B](https://huggingface.co/AxiomModels)
+
+I trained a **billion-parameter language model from scratch** on **100 billion tokens** without knowledge distillation. I’m exploring how much reasoning and tool use I can fit into a model small enough to run on a phone.
+
+- **Axiom-1B** follows instructions, reasons through problems, and calls tools using structured JSON.
+- **Axiom-1B-Search-8K** answers questions from web search results and retrieved documents within an 8,192-token context window.
+
+I plan to release both models’ weights under **Apache 2.0** on [Hugging Face](https://huggingface.co/AxiomModels).
+
 ## More of my work
 
 | Project | Language | What I built |
