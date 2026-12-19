@@ -2,7 +2,9 @@
 
 ## [NexusOS](https://github.com/rajvveer/nexusOs)
 
-I built the **NexusOS kernel from scratch** in C and x86-64 assembly, without using the Linux kernel as a base. I’ve run both **Chrome for Windows** and **Chrome for Linux** on NexusOS.
+I’m building **NexusOS**, an x86-64 operating system with a kernel I wrote from scratch in C and assembly.
+
+I built the bootloader, memory manager, and **Aurora desktop**. Now I can open **Chrome for Windows** and load a web page through my own TCP/IP stack.
 
 [![Chrome, Terminal and Files running side by side on the NexusOS Aurora desktop](https://raw.githubusercontent.com/rajvveer/nexusOs/main/screenshots/os-hero.png)](https://github.com/rajvveer/nexusOs)
 
