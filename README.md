@@ -2,7 +2,7 @@
 
 ## [NexusOS](https://github.com/rajvveer/nexusOs)
 
-I’m building an x86-64 operating system in C and assembly. My kernel implements the Linux interfaces Chrome needs. Below, Chrome runs alongside Terminal and Files on the Aurora desktop.
+I built the **NexusOS kernel from scratch** in C and x86-64 assembly, without using the Linux kernel as a base. I’ve run both **Chrome for Windows** and **Chrome for Linux** on NexusOS.
 
 [![Chrome, Terminal and Files running side by side on the NexusOS Aurora desktop](https://raw.githubusercontent.com/rajvveer/nexusOs/main/screenshots/os-hero.png)](https://github.com/rajvveer/nexusOs)
 
