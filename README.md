@@ -1,15 +1,31 @@
-# Hi, I’m Rajveer
+![Rajveer Shekhawat, systems and full-stack developer in Jaipur, India. C, C++, Rust, TypeScript, JavaScript and Dart.](./jaipur.png)
 
-I’m a systems and full-stack developer based in Jaipur. I’m building [NexusOS](https://github.com/rajvveer/nexusOs), an x86-64 operating system with its own kernel and desktop, written in C and assembly.
+## [NexusOS](https://github.com/rajvveer/nexusOs)
+
+I’m building an x86-64 operating system in C and assembly. My kernel implements the Linux interfaces Chrome needs. Below, Chrome runs alongside Terminal and Files on the Aurora desktop.
 
 [![Chrome, Terminal and Files running side by side on the NexusOS Aurora desktop](https://raw.githubusercontent.com/rajvveer/nexusOs/main/screenshots/os-hero.png)](https://github.com/rajvveer/nexusOs)
 
-**Chrome startup in NexusOS** · I changed how the system reads from disk, caches files and redraws windows. In a QEMU test, the time to load Chrome’s first HTTPS page fell from **61 seconds to 14**. [NexusOS screenshots and measurements](https://github.com/rajvveer/nexusOs#-screenshots)
+<p align="center">
+  <a href="https://github.com/rajvveer/nexusOs#-boot-flow">Boot sequence</a> &nbsp; · &nbsp;
+  <a href="https://github.com/rajvveer/nexusOs#%EF%B8%8F-architecture-overview">Architecture</a> &nbsp; · &nbsp;
+  <a href="https://github.com/rajvveer/nexusOs#-build--run">Build &amp; run</a> &nbsp; · &nbsp;
+  <a href="https://github.com/rajvveer/nexusOs#-screenshots">Screenshot gallery</a>
+</p>
 
-### More of my work
+<details>
+<summary><strong>How I cut Chrome’s first page load from 61s to 14s in QEMU</strong></summary>
 
-- **[Pulse](https://github.com/rajvveer/Pulse_backend_c-)** · I ported a neighborhood social network’s backend from Node.js to C++ and built a [Next.js moderation dashboard](https://github.com/rajvveer/Pulse_admin).
-- **[EditAI](https://github.com/rajvveer/editAi)** · A Rust API for image editing. Clients can queue and cancel jobs, and saved projects survive a server restart. [Run the checks](https://github.com/rajvveer/editAi#verification).
-- **[ASHVECTOR](https://github.com/rajvveer/Call_oF_Duty)** · A 6v6 browser shooter built with TypeScript and Three.js. The [networking guide](https://github.com/rajvveer/Call_oF_Duty/blob/main/docs/NETWORKING.md) explains how clients predict movement between server updates.
-- **[Samurai](https://github.com/rajvveer/Samurai)** · I tested how a JavaScript activity feed handles up to 900,000 events. The [load test report](https://github.com/rajvveer/Samurai/blob/main/docs/LOAD_TEST_REPORT.md) shows where latency spikes as more clients connect.
-- **[ArvyaX](https://github.com/rajvveer/arya)** · A [Flutter app](https://github.com/rajvveer/arya#architecture-explanation) written in Dart. It plays ambient audio on a timer and saves journal entries on the device.
+I switched disk reads to DMA, bounded the filesystem cache and limited redraws to parts of the screen that changed. On the same 1080p Windows test setup, Chrome’s first window appeared in **9.20s**, down from **53.63s**. Its first HTTPS page finished loading in **13.62s**, down from **61.04s**. [Measurements and remaining latency issues](https://github.com/rajvveer/nexusOs#-screenshots).
+
+</details>
+
+## More of my work
+
+| Project | Language | What I built |
+| :--- | :--- | :--- |
+| **[Pulse](https://github.com/rajvveer/Pulse_backend_c-)** | `C++` | I ported a neighborhood social network’s backend from Node.js to C++ and built a [Next.js moderation dashboard](https://github.com/rajvveer/Pulse_admin). |
+| **[EditAI](https://github.com/rajvveer/editAi)** | `Rust` | An image editing API with [tests for job cancellation and persistence](https://github.com/rajvveer/editAi#verification). |
+| **[ASHVECTOR](https://github.com/rajvveer/Call_oF_Duty)** | `TypeScript` | A 6v6 browser shooter with a Three.js client and a [server that synchronizes each match](https://github.com/rajvveer/Call_oF_Duty/blob/main/docs/NETWORKING.md). |
+| **[Samurai](https://github.com/rajvveer/Samurai)** | `JavaScript` | A live activity feed with notifications. I [load-tested the API](https://github.com/rajvveer/Samurai/blob/main/docs/LOAD_TEST_REPORT.md) with up to 900,000 events. |
+| **[ArvyaX](https://github.com/rajvveer/arya)** | `Dart` | A [Flutter app](https://github.com/rajvveer/arya#architecture-explanation) that pairs timed ambient audio with a journal stored on the device. |
