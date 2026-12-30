@@ -1,4 +1,7 @@
-![Rajveer Shekhawat, systems and full-stack developer in Jaipur, India. C, C++, Rust, TypeScript, JavaScript and Dart.](./jaipur.png)
+<picture>
+  <source media="(max-width: 680px)" srcset="./profile-banner-mobile.png">
+  <img src="./profile-banner.png" width="100%" alt="Rajveer Shekhawat — Operating systems and language models">
+</picture>
 
 ## [NexusOS](https://github.com/rajvveer/nexusOs)
 
