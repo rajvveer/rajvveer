@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0a19">
+  <meta name="description" content="A three-lane arcade racer by Rajveer Shekhawat. Dodge traffic and collect diamonds to power your shield.">
+  <title>Nexus Drive · Rajveer Shekhawat</title>
+  <link rel="icon" href="./car.png" type="image/png">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./game.mjs"></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1><svg aria-hidden="true" width="32" height="24" viewBox="0 0 32 24"><path fill="#62f9ed" d="M0 24 8 0h6L6 24zm10 0 8-24h6l-8 24z"/><path fill="#f35fa2" d="m20 24 8-24h4l-8 24z"/></svg><span>NEXUS <em>DRIVE</em></span></h1>
+    <div class="tools">
+      <button id="sound" class="square" aria-label="Enable sound" title="Toggle sound (M)" aria-pressed="false">
+        <svg viewBox="0 0 24 24"><path d="M11 4 5.8 8.4H2.6v7.2h3.2L11 20Z"/><path class="mute" d="m16 10 5 5m0-5-5 5"/><path class="loud" d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg>
+      </button>
+      <button id="pause" class="square" aria-label="Pause" title="Pause or resume (P)" disabled>
+        <svg viewBox="0 0 24 24"><path stroke-width="3.5" d="M8 5v14M16 5v14"/></svg>
+      </button>
+      <a class="profile" href="https://github.com/rajvveer" aria-label="Rajveer's GitHub profile">
+        <span>GitHub</span><svg viewBox="0 0 24 24"><path d="m5 19 14-14M6 5h13v13"/></svg>
+      </a>
+    </div>
+  </header>
+  <section id="screen" aria-label="Nexus Drive racing game">
+    <canvas width="640" height="360" aria-label="Steer the red car using the arrow keys or the left and right sides of the road."></canvas>
+    <div id="hud">
+      <div class="readout"><small>SCORE</small><b id="score">000000</b></div>
+      <div id="power"><span aria-hidden="true" id="cells"><i></i><i></i><i></i><i></i><i></i></span><b id="shield" hidden>SHIELD</b></div>
+      <div class="vitals"><div id="health" aria-label="3 lives"><span>♥</span><span>♥</span><span>♥</span></div><small>BEST <b id="best">000000</b></small></div>
+    </div>
+    <div id="overlay">
+      <div class="prompt">
+        <div id="message" role="status"></div>
+        <button id="play" disabled><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" stroke="none" d="M4 1l14 9-14 9z"/></svg><span>LOADING</span></button>
+      </div>
+    </div>
+    <noscript>Enable JavaScript to play Nexus Drive.</noscript>
+  </section>
+  <div class="controls">
+    <button class="steer" id="left" aria-label="Move left"><svg viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></svg></button>
+    <p id="hint"><span class="keys"><kbd>←</kbd><kbd>→</kbd> or <kbd>A</kbd><kbd>D</kbd> to steer</span><span class="touch">Tap either side to steer</span></p>
+    <p class="rule">Dodge traffic<span> · </span>Collect 5 <i class="gem" aria-label="diamonds"></i> for a shield</p>
+    <button class="steer" id="right" aria-label="Move right"><svg viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
+  </div>
+  <footer>Built by <a href="https://github.com/rajvveer">Rajveer Shekhawat</a></footer>
+</main>
+</body>
+</html>
