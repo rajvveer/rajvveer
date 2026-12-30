@@ -1,9 +1,13 @@
-<a href="https://rajvveer.github.io/rajvveer/">
+<a href="https://rajvveer.github.io/rajvveer/commit-hop/">
   <picture>
-    <source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="./race-preview-mobile.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./race-preview.png">
-    <source media="(max-width: 680px)" srcset="./race-preview-mobile.gif">
-    <img src="./race-preview.gif" width="100%" alt="Play Nexus Drive">
+    <source media="(max-width: 680px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./hop-mobile-day.png">
+    <source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="./hop-mobile-night.png">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./hop-day.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./hop-night.png">
+    <source media="(max-width: 680px) and (prefers-color-scheme: light)" srcset="./hop-mobile-day.gif">
+    <source media="(max-width: 680px)" srcset="./hop-mobile-night.gif">
+    <source media="(prefers-color-scheme: light)" srcset="./hop-day.gif">
+    <img src="./hop-night.gif" width="100%" alt="Play Commit Hop">
   </picture>
 </a>
 
