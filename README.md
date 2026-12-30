@@ -1,13 +1,13 @@
 <a href="https://rajvveer.github.io/rajvveer/commit-hop/">
   <picture>
-    <source media="(max-width: 680px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./hop-mobile-day.png">
-    <source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="./hop-mobile-night.png">
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./hop-day.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./hop-night.png">
-    <source media="(max-width: 680px) and (prefers-color-scheme: light)" srcset="./hop-mobile-day.gif">
-    <source media="(max-width: 680px)" srcset="./hop-mobile-night.gif">
-    <source media="(prefers-color-scheme: light)" srcset="./hop-day.gif">
-    <img src="./hop-night.gif" width="100%" alt="Play Commit Hop">
+    <source media="(max-width: 680px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./commit-hop-mobile-day.png">
+    <source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="./commit-hop-mobile-night.png">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./commit-hop-day.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./commit-hop-night.png">
+    <source media="(max-width: 680px) and (prefers-color-scheme: light)" srcset="./commit-hop-mobile-day.gif">
+    <source media="(max-width: 680px)" srcset="./commit-hop-mobile-night.gif">
+    <source media="(prefers-color-scheme: light)" srcset="./commit-hop-day.gif">
+    <img src="./commit-hop-night.gif" width="100%" alt="Commit Hop">
   </picture>
 </a>
 
