@@ -1,9 +1,9 @@
 <a href="https://rajvveer.github.io/rajvveer/">
   <picture>
-    <source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="./drive-mobile.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./drive.png">
-    <source media="(max-width: 680px)" srcset="./drive-mobile.gif">
-    <img src="./drive.gif" width="100%" alt="Play Nexus Drive">
+    <source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="./race-preview-mobile.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./race-preview.png">
+    <source media="(max-width: 680px)" srcset="./race-preview-mobile.gif">
+    <img src="./race-preview.gif" width="100%" alt="Play Nexus Drive">
   </picture>
 </a>
 
