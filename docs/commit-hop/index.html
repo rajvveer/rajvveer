@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080f16">
+  <meta name="description" content="Jump through 53 weeks of real GitHub contributions. Time your hops, collect stars and build a streak.">
+  <title>Commit Hop · 53 weeks, 52 jumps</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" href="./icon.png" type="image/png">
+  <script type="module" src="./game.mjs"></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1><svg viewBox="0 0 31 31" aria-hidden="true"><path d="M1 21h8v8H1zm10-10h8v8h-8zM21 1h8v8h-8z" fill="#a3fc91"/><path d="M11 21h8v8h-8zm10-10h8v8h-8z" fill="#3cc968"/><path d="M21 21h8v8h-8z" fill="#168246"/></svg>Commit<span>Hop</span></h1>
+    <div class="tools">
+      <div class="best" aria-label="Personal best streak"><svg viewBox="0 0 24 24"><path d="M7 3h10v7a5 5 0 0 1-10 0zM7 5H3v2c0 3 1.6 5 4 5m10-7h4v2c0 3-1.6 5-4 5m-5 3v5m-4 1h8"/></svg><span>Best</span> <b id="best">0</b></div>
+      <button id="sound" title="Sound (M)" aria-label="Enable sound" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M11 4 6 8H3v8h3l5 4z"/><path class="off" d="m16 10 5 5m0-5-5 5"/><path class="on" d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg></button>
+      <button id="pause" title="Pause or resume (P)" aria-label="Pause" disabled><svg viewBox="0 0 24 24"><path stroke-width="3.5" d="M8 5v14M16 5v14"/></svg></button>
+    </div>
+  </header>
+  <section id="screen" aria-label="Commit Hop game" aria-describedby="instruction">
+    <canvas width="640" height="300" aria-label="A white rabbit hops across green platforms made from a year of GitHub contributions."></canvas>
+    <div id="hud">
+      <div class="counter">
+        <svg class="fire" viewBox="0 0 18 20"><path fill="#ff8346" d="M7 0h3v3h2v2h2v5h2V8h1v8h-2v2h-3v2H5v-2H3v-2H1V9h2V6h1v4h2V7h2V4H7z"/><path fill="#ffec92" d="M8 9h2v3h2v3h1v2h-2v2H7v-1H5v-4h2v-2h1z"/></svg>
+        <span>Streak</span><b id="streak">0</b><i></i>
+        <svg class="star" viewBox="0 0 20 20"><path fill="#ffda54" d="m10 0 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><b id="stars" aria-label="Stars">0</b>
+      </div>
+      <div id="lives" aria-label="3 lives"></div>
+    </div>
+    <div id="prompt">
+      <div class="dialog">
+        <h2 id="message" role="status"></h2>
+        <p id="detail"></p>
+        <button id="action" disabled><svg viewBox="0 0 20 20"><path d="M4 2v16l14-8z" fill="currentColor" stroke="none"/></svg><span>Loading…</span></button>
+      </div>
+    </div>
+    <noscript>Enable JavaScript to play Commit Hop.</noscript>
+  </section>
+  <div class="help">
+    <p id="instruction"><span class="desktop">Press <kbd>Space</kbd> or click</span><span class="mobile">Tap</span> near the edge to jump.</p>
+    <p>Each landing adds to your streak.</p>
+  </div>
+  <section id="calendar" aria-label="GitHub contribution calendar">
+    <div class="week">
+      <h2>Week <strong id="number">01</strong> <span id="count">/ 53</span></h2>
+      <p id="dates"></p>
+      <p id="total"></p>
+    </div>
+    <div id="graph" role="img" aria-label="The highlighted column is your current platform."></div>
+  </section>
+  <footer>
+    <p>One platform per week. More active days make wider platforms.</p>
+    <a href="https://github.com/rajvveer" aria-label="View the GitHub profile"><span>GitHub</span> ↗</a>
+  </footer>
+</main>
+</body>
+</html>

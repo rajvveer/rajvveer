@@ -1,0 +1,88 @@
+@font-face{font-family:Space;src:url(../space.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Space;src:url(./bold.woff2) format('woff2');font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#a5fb8d;--edge:#293943;--muted:#abbbc1}
+body{margin:0;background:radial-gradient(ellipse at 40% 28%,#142e2b 0%,transparent 67%),#080f16;color:#ecf6f0;font:500 16px Space,system-ui,sans-serif;min-height:100svh;display:grid;place-items:center;overscroll-behavior:none}
+main{width:min(94vw,1140px,max(760px,calc((100svh - 342px)*2.13)));padding:22px 0}
+h1,h2,p{margin:0}
+header,h1,.tools,button,.best,#hud,.counter,#lives,.help,#calendar,footer{display:flex;align-items:center}
+header,.help,#hud,footer{justify-content:space-between}
+header{margin-bottom:18px}
+h1{font-size:clamp(22px,3vw,32px);line-height:1.1;letter-spacing:-.05em}
+h1 svg{width:1em;margin-right:.36em}
+h1 span{color:var(--mint);margin-left:.17em}
+.tools{gap:9px}.best{gap:7px;color:#c5d3d5;margin-right:13px}.best b{color:white}
+.tools svg,button svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;width:20px;height:20px}
+.best svg{color:#f7ca58;width:19px}
+button{justify-content:center;gap:8px;border-radius:12px;border:1px solid var(--edge);background:#14202b;color:white;width:40px;height:40px;cursor:pointer;touch-action:manipulation;font:inherit}
+button:disabled{opacity:.46;cursor:default}
+button:focus-visible,a:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+#sound[aria-pressed=false] .on,#sound[aria-pressed=true] .off,.mobile,[hidden],#prompt :empty:not(svg,path){display:none!important}
+#sound[aria-pressed=true]{color:var(--mint)}
+#screen{position:relative;aspect-ratio:64/30;border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px #ffffff22,0 12px 36px #0003;background:#153749;isolation:isolate;touch-action:none;user-select:none;-webkit-user-select:none;container-type:inline-size;cursor:pointer}
+canvas{display:block;width:100%;height:100%;image-rendering:pixelated}
+#hud{position:absolute;inset:0 0 auto;padding:2%;pointer-events:none}
+.counter,#lives{background:#081726d6;border:1px solid #ffffff31;border-radius:11px;height:clamp(32px,4.4cqw,44px);gap:.45em;padding:0 .82em;font-size:clamp(13px,1.7cqw,18px);font-variant-numeric:tabular-nums}
+.counter svg{width:1em;height:1.07em}
+.counter i{width:1px;height:1em;background:#ffffff46;margin:0 .25em}
+#lives svg{width:1.1em;height:1em;fill:#ff586c}
+#lives svg.empty{fill:#61767c}
+#prompt{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;padding-bottom:3%;pointer-events:none}
+#prompt.modal{align-items:center;padding:0;background:#04111a80;backdrop-filter:blur(2px);pointer-events:auto}
+.dialog{text-align:center}
+.modal .dialog{padding:clamp(18px,3cqw,36px) clamp(22px,5cqw,55px);background:#091821f5;border:1px solid #b2fcee3b;border-radius:20px;box-shadow:0 8px 48px #0004}
+.dialog h2{font-size:clamp(24px,4cqw,40px);letter-spacing:-.045em}
+.dialog p{color:#d2e5dd;margin:6px 0 21px;font-size:clamp(14px,2cqw,18px)}
+#action{margin:auto;background:var(--mint);color:#0d2119;font-size:clamp(16px,2cqw,20px);font-weight:700;letter-spacing:-.02em;height:clamp(45px,5.6cqw,56px);width:max-content;min-width:150px;padding:0 1.35em;box-shadow:0 4px #439455,0 9px 28px #031c24a1;pointer-events:auto;border:1px solid #dcffdb;border-radius:13px}
+#action svg{width:1em}
+#action:active{transform:translateY(2px)}
+.help{font-size:15px;margin:17px 0;color:#e0ece9}
+.help p:last-child{color:var(--muted)}
+kbd{font:inherit;font-size:.94em;display:inline-block;padding:2px 9px;margin:0 2px 2px;border-radius:6px;border:1px solid #405459;background:#19262f;box-shadow:0 2px #314449}
+#calendar{padding:17px 20px;gap:28px;background:#0e1a22d9;border:1px solid #243441;border-radius:15px;min-height:104px}
+.week{flex:0 0 164px}
+.week h2{font-size:20px;letter-spacing:-.03em;white-space:nowrap}
+.week span{color:#93a2ac;font-size:.84em}
+.week p{font-size:14px;color:var(--muted);margin-top:3px}
+.week #total{color:#8eeea2}
+#graph{display:flex;align-items:center;gap:clamp(1px,.28vw,4px);flex:auto;isolation:isolate}
+.column{position:relative;flex:1;display:grid;gap:clamp(1px,.28vw,4px);grid-template-rows:repeat(7,1fr)}
+.column.done:after{content:'';background:var(--mint);height:2px;position:absolute;bottom:-7px;left:0;right:0;border-radius:1px}
+.column.here:before{content:'';position:absolute;inset:-5px -2px;border:2px solid #ffda61;box-shadow:0 0 10px #ffe36238;border-radius:5px}
+.column div{aspect-ratio:1;border-radius:16%;background:var(--cell)}
+footer{margin-top:14px;color:#94a9b1;font-size:13px;gap:10px}
+a{color:#bfcecf;text-decoration:none;white-space:nowrap}
+@media(hover:hover){button:hover:not(:disabled){border-color:#9abcb5;background:#22353e}#action:hover{background:#c6ffae}a:hover{color:var(--mint)}}
+@media(max-width:810px),(pointer:coarse){
+  .mobile{display:inline!important}.desktop{display:none}.help{justify-content:center;font-size:14px;margin:15px 0}
+  .help p:last-child{display:none}
+}
+@media(max-width:810px){
+  main{width:94vw;padding:15px 0}
+  #screen{aspect-ratio:1.62}
+  #calendar{display:block;padding:14px 13px 19px}
+  .week{display:flex;gap:9px;align-items:baseline;margin-bottom:16px}
+  .week h2{font-size:16px}.week p{font-size:12px}.week #total{margin-left:auto}
+  .column.here:before{border-width:1px;inset:-3px -1px}.column.done:after{bottom:-5px}
+  footer{font-size:12px}
+}
+@media(max-width:560px){
+  #screen{aspect-ratio:1.08;border-radius:14px}
+  header{margin-bottom:13px}
+  .tools{gap:6px}.best{font-size:14px;margin-right:4px;gap:5px}.best svg{width:16px}
+  .tools button{height:35px;width:35px;border-radius:10px}
+  #hud{padding:3%}
+  #prompt{padding-bottom:5%}
+  #graph,.column{gap:1.3px}
+  .week{gap:6px;flex-wrap:wrap}.week h2{font-size:15px}.week p{font-size:11px}
+  #calendar{padding:12px 9px 16px;min-height:0}
+  footer p{max-width:74%}
+}
+@media(max-width:370px){.best span,#dates{display:none}}
+@media(max-height:520px) and (orientation:landscape){
+  main{width:min(100vw,213svh);padding:0;position:relative}
+  #screen{border-radius:0;aspect-ratio:64/30}
+  .help,footer,#calendar,h1,.best{display:none}
+  header{position:absolute;z-index:4;right:2%;top:24%}
+  .tools{flex-direction:column}
+}
