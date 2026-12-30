@@ -1,7 +1,13 @@
-<picture>
-  <source media="(max-width: 680px)" srcset="./profile-banner-mobile.png">
-  <img src="./profile-banner.png" width="100%" alt="Rajveer Shekhawat — Operating systems and language models">
-</picture>
+<a href="https://rajvveer.github.io/rajvveer/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./nexus-drive.png">
+    <img src="./nexus-drive.gif" width="100%" alt="Play Nexus Drive, a racing game by Rajveer Shekhawat">
+  </picture>
+</a>
+
+<p align="center">
+  <a href="https://rajvveer.github.io/rajvveer/"><strong>Play Nexus Drive ↗</strong></a> &nbsp; · &nbsp; Steer with <kbd>←</kbd> <kbd>→</kbd> or tap either side.
+</p>
 
 ## [NexusOS](https://github.com/rajvveer/nexusOs)
 
