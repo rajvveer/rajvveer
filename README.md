@@ -1,9 +1,9 @@
 <a href="https://rajvveer.github.io/rajvveer/">
   <picture>
-    <source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="./play-mobile.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./play.png">
-    <source media="(max-width: 680px)" srcset="./play-mobile.gif">
-    <img src="./play.gif" width="100%" alt="Play Nexus Drive, a racing game by Rajveer Shekhawat">
+    <source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="./drive-mobile.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./drive.png">
+    <source media="(max-width: 680px)" srcset="./drive-mobile.gif">
+    <img src="./drive.gif" width="100%" alt="Play Nexus Drive">
   </picture>
 </a>
 
